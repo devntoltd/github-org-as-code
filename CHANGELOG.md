@@ -8,6 +8,8 @@ release unchanged.
 
 ## [Unreleased]
 
+## [2.0.4] - 2026-12-24
+
 ### Fixed
 
 - `-ManualChecklist`, `-PageWalk` and `engine/settings.md` list who is billed for Copilot code reviews, reviews without
@@ -116,7 +118,8 @@ release unchanged.
 
 `1.0`: the first format. A config sets `"configVersion": "1.0"`.
 
-[Unreleased]: https://github.com/devntoltd/github-org-as-code/compare/v2.0.3...HEAD
+[Unreleased]: https://github.com/devntoltd/github-org-as-code/compare/v2.0.4...HEAD
+[2.0.4]: https://github.com/devntoltd/github-org-as-code/compare/v2.0.3...v2.0.4
 [2.0.3]: https://github.com/devntoltd/github-org-as-code/compare/v2.0.2...v2.0.3
 [2.0.2]: https://github.com/devntoltd/github-org-as-code/compare/v2.0.1...v2.0.2
 [2.0.1]: https://github.com/devntoltd/github-org-as-code/compare/v2.0.0...v2.0.1
