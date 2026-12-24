@@ -8,10 +8,13 @@ release unchanged.
 
 ## [Unreleased]
 
+## [2.0.3] - 2026-12-24
+
 ### Changed
 
 - `engine/examples/org-checks.yml` runs zizmor 1.33.1 (by `zizmor-action` v0.9.2), Betterleaks 1.10.1 and shellcheck
-  0.12.0. Copy it over `org-checks.yml` beside `github.json` and to `.github`, as for 2.0.2.
+  0.12.0. Copy it over `org-checks.yml` beside `github.json` (`run.ps1` warns until you do), then to `.github`, and put
+  its merge commit there in `ruleset.rules.workflows[].sha`.
 
 ## [2.0.2] - 2026-11-17
 
@@ -101,7 +104,8 @@ release unchanged.
 
 `1.0`: the first format. A config sets `"configVersion": "1.0"`.
 
-[Unreleased]: https://github.com/devntoltd/github-org-as-code/compare/v2.0.2...HEAD
+[Unreleased]: https://github.com/devntoltd/github-org-as-code/compare/v2.0.3...HEAD
+[2.0.3]: https://github.com/devntoltd/github-org-as-code/compare/v2.0.2...v2.0.3
 [2.0.2]: https://github.com/devntoltd/github-org-as-code/compare/v2.0.1...v2.0.2
 [2.0.1]: https://github.com/devntoltd/github-org-as-code/compare/v2.0.0...v2.0.1
 [2.0.0]: https://github.com/devntoltd/github-org-as-code/compare/v1.1.0...v2.0.0
