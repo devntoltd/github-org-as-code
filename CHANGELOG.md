@@ -8,6 +8,11 @@ release unchanged.
 
 ## [Unreleased]
 
+### Changed
+
+- `engine/examples/org-checks.yml` runs `zizmor-action` v0.9.2; zizmor stays at 1.32.0. Copy it over `org-checks.yml`
+  beside `github.json` and to `.github`, as for 2.0.2.
+
 ## [2.0.2] - 2026-11-17
 
 ### Changed
