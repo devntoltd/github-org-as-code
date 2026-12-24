@@ -4,7 +4,7 @@
     # PowerShell modules of the checks: name -> version. tools/Invoke-Coverage.ps1 and tools/Invoke-Lint.ps1 load
     # exactly these. Not read by the engine, whose runtime modules (none) are in modules.lock.psd1.
     Modules = @{
-        'Pester'           = '6.2.0'
+        'Pester'           = '6.3.0'
         'PSScriptAnalyzer' = '1.25.0'
     }
     # Command-line tools of the checks: command -> the version .github/workflows/ci.yml pins (a test keeps both equal),
@@ -25,15 +25,15 @@
             }
         }
         'betterleaks'          = @{
-            Version    = '1.9.0'
+            Version    = '1.10.1'
             Repository = 'betterleaks/betterleaks'
-            Tag        = 'v1.9.0'
+            Tag        = 'v1.10.1'
             Assets     = @{
-                'linux-arm64' = @{ Name = 'betterleaks_1.9.0_linux_arm64.tar.gz'; Sha256 = '1d39116e0a58dc94574715e2aa12a2dbd5062f193eee3fec011fef6ba06bd13b' }
-                'linux-x64'   = @{ Name = 'betterleaks_1.9.0_linux_x64.tar.gz'; Sha256 = 'f8b185a39ffcece2a1ca82bf3a4e7435cd81963ffd16b7a9128daf75f35f6de7' }
-                'macos-arm64' = @{ Name = 'betterleaks_1.9.0_darwin_arm64.tar.gz'; Sha256 = '83dd7eaab13d44a1e8e347a17064cdef153a1478db473276d41b38d55613d3f2' }
-                'macos-x64'   = @{ Name = 'betterleaks_1.9.0_darwin_x64.tar.gz'; Sha256 = '68dfd83458d9e7f90663daa7a81c7f944083b170dae82e4f5f8d0581ed519ef1' }
-                'windows-x64' = @{ Name = 'betterleaks_1.9.0_windows_x64.zip'; Sha256 = 'b765daec9fda475b031b5a5159798cbe4294a3f2a50683cbc0471226e376d3da' }
+                'linux-arm64' = @{ Name = 'betterleaks_1.10.1_linux_arm64.tar.gz'; Sha256 = '62a63199f9f61a6b5e5a6f58f048493db20fbc8c770014f4d903a4d97886e1bf' }
+                'linux-x64'   = @{ Name = 'betterleaks_1.10.1_linux_x64.tar.gz'; Sha256 = 'c174b42d7aa60caf58c0c3e555c0e4bed01fe6b0d99a412bce777b5af4ce913e' }
+                'macos-arm64' = @{ Name = 'betterleaks_1.10.1_darwin_arm64.tar.gz'; Sha256 = 'ca91eb3b006f15478411f235b5e2712fb15cea74f6701ebadc2364efe0af1403' }
+                'macos-x64'   = @{ Name = 'betterleaks_1.10.1_darwin_x64.tar.gz'; Sha256 = '1ae2e3885d161918d8ad2e911e205e73f0d9ffba52c85b38126586c52d355ef4' }
+                'windows-x64' = @{ Name = 'betterleaks_1.10.1_windows_x64.zip'; Sha256 = '53d4b37635a999992fb8e1d79f8215279315cbb3b4139314289b69407e79143d' }
             }
         }
         'editorconfig-checker' = @{
@@ -63,27 +63,27 @@
         }
         # actionlint runs it on the run: scripts of the workflows only when it is installed, and skips them silently otherwise.
         'shellcheck'           = @{
-            Version    = '0.11.0'
+            Version    = '0.12.0'
             Repository = 'koalaman/shellcheck'
-            Tag        = 'v0.11.0'
+            Tag        = 'v0.12.0'
             Assets     = @{
-                'linux-arm64' = @{ Name = 'shellcheck-v0.11.0.linux.aarch64.tar.gz'; Sha256 = '68a8133197a50beb8803f8d42f9908d1af1c5540d4bb05fdfca8c1fa47decefc' }
-                'linux-x64'   = @{ Name = 'shellcheck-v0.11.0.linux.x86_64.tar.gz'; Sha256 = 'b7af85e41cc99489dcc21d66c6d5f3685138f06d34651e6d34b42ec6d54fe6f6' }
-                'macos-arm64' = @{ Name = 'shellcheck-v0.11.0.darwin.aarch64.tar.gz'; Sha256 = '339b930feb1ea764467013cc1f72d09cd6b869ebf1013296ba9055ab2ffbd26f' }
-                'macos-x64'   = @{ Name = 'shellcheck-v0.11.0.darwin.x86_64.tar.gz'; Sha256 = 'c2c15e08df0e8fbc374c335b230a7ee958c313fa5714817a59aa59f1aa594f51' }
-                'windows-x64' = @{ Name = 'shellcheck-v0.11.0.zip'; Sha256 = '8a4e35ab0b331c85d73567b12f2a444df187f483e5079ceffa6bda1faa2e740e' }
+                'linux-arm64' = @{ Name = 'shellcheck-v0.12.0.linux.aarch64.tar.gz'; Sha256 = '67c620344c90f87fe229844d537bc45499c9e6bb93efeb136d0ccf05b6f51aed' }
+                'linux-x64'   = @{ Name = 'shellcheck-v0.12.0.linux.x86_64.tar.gz'; Sha256 = '11b3672390576d2dc9d7172d52d51a90f917100b07e0f840a1a96bcc6bc9294e' }
+                'macos-arm64' = @{ Name = 'shellcheck-v0.12.0.darwin.aarch64.tar.gz'; Sha256 = 'c014f7e5f766d68c9ce6f2cd322f8c2b7e531dc7ad7f008b30ec76b6d606a307' }
+                'macos-x64'   = @{ Name = 'shellcheck-v0.12.0.darwin.x86_64.tar.gz'; Sha256 = '5d7d970bb3b1f4bbc085bb832931732628969873df9e13678cd0204ab540fc65' }
+                'windows-x64' = @{ Name = 'shellcheck-v0.12.0.zip'; Sha256 = '42c9b96f4fe8a066c2895af28eb6ddfc95cc90ec17d0b7ddb8ced40237418507' }
             }
         }
         'zizmor'               = @{
-            Version    = '1.32.0'
+            Version    = '1.33.1'
             Repository = 'zizmorcore/zizmor'
-            Tag        = 'v1.32.0'
+            Tag        = 'v1.33.1'
             Assets     = @{
-                'linux-arm64' = @{ Name = 'zizmor-aarch64-unknown-linux-gnu.tar.gz'; Sha256 = 'cb152b207f815116d7fa1c1ee4614f61578803351395052908095e79adfd9fd0' }
-                'linux-x64'   = @{ Name = 'zizmor-x86_64-unknown-linux-gnu.tar.gz'; Sha256 = 'bb110cc765eca9cd7efb2e284a956be5974c60027b0970f16397d86208a9957b' }
-                'macos-arm64' = @{ Name = 'zizmor-aarch64-apple-darwin.tar.gz'; Sha256 = '6efed18c4539a663fd3c851a2be9533fd8456c4e646d9416206da059154a0d3c' }
-                'macos-x64'   = @{ Name = 'zizmor-x86_64-apple-darwin.tar.gz'; Sha256 = '6983143c719ada6845a69cc4dd2bacc215f971662fecd8bbd2678388e5ce5969' }
-                'windows-x64' = @{ Name = 'zizmor-x86_64-pc-windows-msvc.zip'; Sha256 = 'd284a16e09d9df4ce2c000357e7b59bd531be093bea5718a1ce225b449b59d49' }
+                'linux-arm64' = @{ Name = 'zizmor-aarch64-unknown-linux-gnu.tar.gz'; Sha256 = 'aa487c792a7cbbe86e4f8dccd3b66de33b3b51813c090aaa0842d7ea08a3fc35' }
+                'linux-x64'   = @{ Name = 'zizmor-x86_64-unknown-linux-gnu.tar.gz'; Sha256 = '3e6a301c7a820a2501915f5a9de8c0486da82bdec7965f068477538a98743d43' }
+                'macos-arm64' = @{ Name = 'zizmor-aarch64-apple-darwin.tar.gz'; Sha256 = '68516d45723aac36e9c87c47d56e8418009fcb919c6ceb44514d85b9d0c1c011' }
+                'macos-x64'   = @{ Name = 'zizmor-x86_64-apple-darwin.tar.gz'; Sha256 = '8b609d38243c6dd6ddd29bf93d02d886eb507383fe4735b1cde73e66e4de4f29' }
+                'windows-x64' = @{ Name = 'zizmor-x86_64-pc-windows-msvc.zip'; Sha256 = 'f02ebeedf651da468b4de19d31f0609050af74e11be41dc46d82e355cf44f68b' }
             }
         }
     }

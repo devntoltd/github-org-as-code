@@ -10,8 +10,8 @@ release unchanged.
 
 ### Changed
 
-- `engine/examples/org-checks.yml` runs `zizmor-action` v0.9.2; zizmor stays at 1.32.0. Copy it over `org-checks.yml`
-  beside `github.json` and to `.github`, as for 2.0.2.
+- `engine/examples/org-checks.yml` runs zizmor 1.33.1 (by `zizmor-action` v0.9.2), Betterleaks 1.10.1 and shellcheck
+  0.12.0. Copy it over `org-checks.yml` beside `github.json` and to `.github`, as for 2.0.2.
 
 ## [2.0.2] - 2026-11-17
 
