@@ -15,6 +15,11 @@ release unchanged.
   where GitHub moved them from *Copilot > Policies*. The config fields stay in `copilot.policies`. The new controls
   *License compliance* and *Dependency vulnerabilities* of that page are listed as not managed.
 
+### Changed
+
+- The endpoint catalog and `engine/settings.md` list the three new operations of GitHub's REST API that dry run custom
+  secret scanning patterns, as `unused`: the engine does not manage custom patterns.
+
 ## [2.0.3] - 2026-12-24
 
 ### Changed
