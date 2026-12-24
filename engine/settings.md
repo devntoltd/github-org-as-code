@@ -1129,6 +1129,9 @@ Every operation under `/orgs/{org}` and `/organizations/{org}` of REST API versi
 | POST | `/orgs/{org}/secret-scanning/custom-patterns` | unused | custom secret patterns, objects, none defined |
 | DELETE | `/orgs/{org}/secret-scanning/custom-patterns` | unused | custom secret patterns, objects, none defined |
 | PATCH | `/orgs/{org}/secret-scanning/custom-patterns/{pattern_id}` | unused | custom secret patterns, objects, none defined |
+| POST | `/orgs/{org}/secret-scanning/custom-patterns/dry-runs` | unused | custom secret patterns, objects, none defined |
+| GET | `/orgs/{org}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}` | unused | custom secret patterns, objects, none defined |
+| DELETE | `/orgs/{org}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}` | unused | custom secret patterns, objects, none defined |
 | GET | `/orgs/{org}/secret-scanning/pattern-configurations` | unused | the push protection of each secret pattern, a choice per pattern: on 2026-11-10 all 604 provider patterns answered not-set (GitHub's default) and none was custom |
 | PATCH | `/orgs/{org}/secret-scanning/pattern-configurations` | unused | overrides the push protection of single patterns, which the engine leaves at GitHub's defaults |
 

@@ -1183,6 +1183,15 @@
             POST     = @{ Status = 'unused'; Reason = 'custom secret patterns, objects, none defined' }
             DELETE   = @{ Status = 'unused'; Reason = 'custom secret patterns, objects, none defined' }
         }
+        '/orgs/{org}/secret-scanning/custom-patterns/dry-runs'                                      = @{
+            Category = 'secret-scanning'
+            POST     = @{ Status = 'unused'; Reason = 'custom secret patterns, objects, none defined' }
+        }
+        '/orgs/{org}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}'                         = @{
+            Category = 'secret-scanning'
+            GET      = @{ Status = 'unused'; Reason = 'custom secret patterns, objects, none defined' }
+            DELETE   = @{ Status = 'unused'; Reason = 'custom secret patterns, objects, none defined' }
+        }
         '/orgs/{org}/secret-scanning/custom-patterns/{pattern_id}'                                  = @{
             Category = 'secret-scanning'
             PATCH    = @{ Status = 'unused'; Reason = 'custom secret patterns, objects, none defined' }
