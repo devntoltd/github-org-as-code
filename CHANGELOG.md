@@ -8,6 +8,13 @@ release unchanged.
 
 ## [Unreleased]
 
+### Fixed
+
+- `-ManualChecklist`, `-PageWalk` and `engine/settings.md` list who is billed for Copilot code reviews, reviews without
+  a Copilot license and the preview features of code review on *Copilot > Code review*, group *Access and licensing*,
+  where GitHub moved them from *Copilot > Policies*. The config fields stay in `copilot.policies`. The new controls
+  *License compliance* and *Dependency vulnerabilities* of that page are listed as not managed.
+
 ## [2.0.3] - 2026-12-24
 
 ### Changed

@@ -244,9 +244,6 @@ Rows in the order of the page; UI read on 2026-11-17.
 | Web & mobile > Copilot metrics industry comparison | `copilot.policies.metrics_industry_comparison` | `disabled` | manual | UI only | - | on the page |
 | Web & mobile > Copilot usage metrics | `copilot.policies.usage_metrics` | - | manual | UI only | - | on the page |
 | Web & mobile > Copilot code review | `copilot.policies.code_review` | `enabled` | check | read and write | `GET orgs/{org}/copilot/policies/code-review .configured_state` | `PUT orgs/{org}/copilot/policies/code-review` |
-| Copilot code review > Choose how members with a Copilot license are billed (under "Choose how members with a Copilot license are billed", true is "Organization") | `copilot.policies.bill_reviews_to_organization` | `true` | manual | UI only | - | on the page |
-| Copilot code review > Allow reviews without a Copilot license | `copilot.policies.reviews_without_license` | `false` | manual | UI only | - | on the page |
-| Copilot code review > Opt in to preview features | `copilot.policies.code_review_preview_features` | `false` | manual | UI only | - | on the page |
 | Web & mobile > MCP servers in Copilot | `copilot.policies.mcp_servers` | `disabled` | manual | UI only | - | on the page |
 | Editors > Copilot Chat in the IDE | `copilot.policies.ide_chat` | - | check | read only | `GET orgs/{org}/copilot/billing .ide_chat` | on the page |
 | Editors > Copilot Agent Mode in IDE Chat | `copilot.policies.agent_mode_ide` | - | manual | UI only | - | on the page |
@@ -307,15 +304,20 @@ Rows in the order of the page; UI read on 2026-11-17.
 
 ### Copilot > Code review (`copilot/code_review`)
 
-Rows in the order of the page; UI read on 2026-11-17.
+Rows in the order of the page; UI read on 2026-12-24.
 
 | Setting | Config | Recommended | Mode | API | Read | Change |
 | --- | --- | --- | --- | --- | --- | --- |
 | General > Default review effort level (under "General" set "Default review effort level") | `copilot.codeReview.default_review_effort` | - | check | read and write | `GET orgs/{org}/copilot/code-review/settings .default_review_effort.configured` | `PATCH orgs/{org}/copilot/code-review/settings` |
 | General > Maximum review effort (under "General" choose "Maximum review effort") | `copilot.codeReview.maximum_review_effort` | `balanced` | manual | UI only | - | on the page |
 | Approvals > Allow Copilot to approve pull requests | `copilot.codeReview.approve_pull_requests` | `disabled_everywhere` | manual | UI only | - | on the page |
+| Access and licensing > Choose how members with a Copilot license are billed (under "Choose how members with a Copilot license are billed", true is "Organization") | `copilot.policies.bill_reviews_to_organization` | `true` | manual | UI only | - | on the page |
+| Access and licensing > Allow reviews without a Copilot license | `copilot.policies.reviews_without_license` | `false` | manual | UI only | - | on the page |
+| Access and licensing > Preview features | `copilot.policies.code_review_preview_features` | `false` | manual | UI only | - | on the page |
 | Access and licensing > Block reviews requested with an external Copilot license | `copilot.codeReview.block_external_license_reviews` | `true` | manual | UI only | - | on the page |
 | Automatic code review | - | - | not managed | - | - | the rulesets with a Copilot code review rule; the organization ruleset sets it (ruleset.rules.copilotCodeReview) |
+| Dependency vulnerabilities | - | - | not managed | - | - | adds to the AI credits of each review, left off |
+| License compliance | - | - | not managed | - | - | adds to the AI credits of each review, left off |
 | Secret Protection AI Scan | - | - | not managed | - | - | a preview, left off |
 
 ### Copilot > Internet access (`copilot/internet_access`)

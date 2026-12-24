@@ -834,7 +834,19 @@ Describe 'Get-GitHubOrgSettingReference' {
         $path = [char]96 + 'copilot.policies.bill_reviews_to_organization' + [char]96
         $line = @($script:reference -split "`n" | Where-Object { $_.Contains($path) })[0]
 
-        $line | Should -BeLike '| Copilot code review > Choose how members with a Copilot license are billed (under "Choose how members with a Copilot license are billed", true is "Organization") | *'
+        $line | Should -BeLike '| Access and licensing > Choose how members with a Copilot license are billed (under "Choose how members with a Copilot license are billed", true is "Organization") | *'
+    }
+
+    It 'lists the review billing and preview rows of copilot.policies on the page of Copilot code review' {
+        $start = $script:reference.IndexOf('### Copilot > Code review (')
+        $section = $script:reference.Substring($start, $script:reference.IndexOf("`n### ", $start) - $start)
+        $labels = @($section -split "`n" | Where-Object { $_ -match 'copilot\.policies\.' } | ForEach-Object { ($_ -split ' \| ')[0] -replace ' \(under .*$' })
+
+        $labels | Should -Be @(
+            '| Access and licensing > Choose how members with a Copilot license are billed'
+            '| Access and licensing > Allow reviews without a Copilot license'
+            '| Access and licensing > Preview features'
+        )
     }
 
     It 'escapes the angle brackets of a UI label, which Markdown would read as HTML' {
